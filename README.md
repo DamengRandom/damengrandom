@@ -1,13 +1,12 @@
-<div align="center">
-<pre>
-██████╗  █████╗ ███╗   ███╗███████╗███╗   ██╗ ██████╗ 
-██╔══██╗██╔══██╗████╗ ████║██╔════╝████╗  ██║██╔════╝ 
-██║  ██║███████║██╔████╔██║█████╗  ██╔██╗ ██║██║  ███╗
-██║  ██║██╔══██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║██║   ██║
-██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║ ╚████║╚██████╔╝
-╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
-</pre>
-</div>
+<!-- Spaces in this art are non-breaking (U+00A0); normal spaces would collapse and break the alignment -->
+<h4 align="center"><samp>
+██████╗  █████╗ ███╗   ███╗███████╗███╗   ██╗ ██████╗ <br>
+██╔══██╗██╔══██╗████╗ ████║██╔════╝████╗  ██║██╔════╝ <br>
+██║  ██║███████║██╔████╔██║█████╗  ██╔██╗ ██║██║  ███╗<br>
+██║  ██║██╔══██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║██║   ██║<br>
+██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║ ╚████║╚██████╔╝<br>
+╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
+</samp></h4>
 
 <h3 align="center">A passionate software engineer from Sydney</h3>
 <h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>
@@ -15,13 +14,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=damonwu&label=Profile%20views&color=0e75b6&style=flat" alt="damonwu" />
 </p>
-
----
-
-- 🔭 I’m currently working on **Vue/React UI projects + some AI stuffs**
-- 👯 I’m looking to collaborate on **open-source frontend projects**
-- 📫 How to reach me (Discord 🏕): **mundo5568**
-- ⚡ Fun fact: I love to work on some fancy projects ~
 
 ---
 
@@ -76,9 +68,8 @@ Anything can happen in our life. We cannot choose what happens to us, but we can
 
 ### Doing 🚀
 
-<p align="left">
-  Please check my current AI agent side project <a href="https://github.com/DamengRandom/oh-my-workers" target="_blank">oh-my-workers</a> (Your star is the biggest motivation for me to keep going 🙏)
-</p>
+- 🐚 I'm currently learning **Bash**: [bash-recall-102](https://github.com/DamengRandom/bash-recall-102)
+- 📗 I'm currently studying **Next.js**: [next-docker-recall-2026](https://github.com/DamengRandom/next-docker-recall-2026)
 
 ---
 

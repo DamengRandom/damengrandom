@@ -16,9 +16,7 @@
 </p>
 
 ```bash
-# Using bash command
-curl -L https://dameng.vercel.app 
-# to access my bash version of profile)
+curl -L https://dameng.vercel.app
 ```
 
 ---

@@ -1,12 +1,12 @@
 <!-- Spaces in this art are non-breaking (U+00A0); normal spaces would collapse and break the alignment -->
-<p align="center"><samp>
+<h4 align="center"><samp>
 ██████╗  █████╗ ███╗   ███╗███████╗███╗   ██╗ ██████╗ <br>
 ██╔══██╗██╔══██╗████╗ ████║██╔════╝████╗  ██║██╔════╝ <br>
 ██║  ██║███████║██╔████╔██║█████╗  ██╔██╗ ██║██║  ███╗<br>
 ██║  ██║██╔══██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║██║   ██║<br>
 ██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║ ╚████║╚██████╔╝<br>
 ╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
-</samp></p>
+</samp></h4>
 
 <h3 align="center">A passionate software engineer from Sydney</h3>
 <h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>
@@ -69,7 +69,7 @@ Anything can happen in our life. We cannot choose what happens to us, but we can
 ### Doing 🚀
 
 - 🐚 I'm currently learning **Bash**: [bash-recall-102](https://github.com/DamengRandom/bash-recall-102)
-- ▲ I'm currently studying **Next.js**: [next-docker-recall-2026](https://github.com/DamengRandom/next-docker-recall-2026)
+- 📗 I'm currently studying **Next.js**: [next-docker-recall-2026](https://github.com/DamengRandom/next-docker-recall-2026)
 
 ---
 

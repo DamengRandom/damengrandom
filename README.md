@@ -1,6 +1,20 @@
-### G'day/Aloha/Hello there 🤗,
+```bash
+#!/usr/bin/env bash
+COLOR='\033[97m'   # 97 = white, 91 = red, 92 = green, 93 = yellow, 96 = cyan
+RESET='\033[0m'
 
-<h1 align="center">Hi 👋, I'm Damon Wu</h1>
+printf "$COLOR"
+cat <<'EOF'
+██████╗  █████╗ ███╗   ███╗███████╗███╗   ██╗ ██████╗ 
+██╔══██╗██╔══██╗████╗ ████║██╔════╝████╗  ██║██╔════╝ 
+██║  ██║███████║██╔████╔██║█████╗  ██╔██╗ ██║██║  ███╗
+██║  ██║██╔══██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║██║   ██║
+██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║ ╚████║╚██████╔╝
+╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
+EOF
+printf "$RESET"
+```
+
 <h3 align="center">A passionate software engineer from Sydney</h3>
 <h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>
 
@@ -37,6 +51,7 @@ Here are some personal note collections I keep updating and revisiting:
 
 ---
 
+<!--
 ### Where is the future ☯️
 
 ---
@@ -63,6 +78,7 @@ To me (on 28/11/2026): lost job at 23 Nov 2026 ..
 Anything can happen in our life. We cannot choose what happens to us, but we can choose how we respond. From [I Ching](https://en.wikipedia.org/wiki/I_Ching) I have learned, the whole world is `0` and `1`, just like coin, which has 2 sides, when dark side comes to us, we should look the positive side, and when bright side shows, we should look at the negative side, balance is key and eventually we can find `0.5` for our own life pace. So keep a good heart, say good words, do good thing and embrace the storm & thunder and sunshine days together, and remember: 就算跪也要跪到終點 — never give up !!!
 
 ---
+-->
 
 ### Doing 🚀
 

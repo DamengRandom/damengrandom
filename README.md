@@ -9,11 +9,17 @@
 </samp></h4>
 
 <h3 align="center">A passionate software engineer from Sydney</h3>
-<h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>
+<h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profile repository.</h5>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=damonwu&label=Profile%20views&color=0e75b6&style=flat" alt="damonwu" />
 </p>
+
+```bash
+# Using bash command
+curl -L https://dameng.vercel.app 
+# to access my bash version of profile)
+```
 
 ---
 

@@ -1,5 +1,5 @@
-import { Helmet } from "react-helmet";
-import { Loader } from 'rsuite';
+import React from "react";
+import Head from "next/head";
 // components
 import Text from "../components/Text";
 
@@ -25,11 +25,11 @@ export default function Index() {
 
   return loader ? (
     <div style={{fontFamily: "monospace", fontSize: "1.2rem"}}>
-      <Loader center content={loadingText} />
+      {loadingText}
     </div>
   ) : (
     <div className="container theme-mode">
-      <Helmet>
+      <Head>
         <title>Dameng - DamengRandom</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="author" content="dameng"></meta>
@@ -38,7 +38,7 @@ export default function Index() {
         <meta property="og:title" content="damengrandom" key="ogtitle" />
         <meta property="og:description" content="please come to damengrandom.now.sh" key="ogdesc" />
         <meta property="og:site_name" content="damengrandom" key="ogsitename" />
-      </Helmet>
+      </Head>
       <div className="section fit">
         <div className="table">
           <div className="table-content">
@@ -132,7 +132,7 @@ export default function Index() {
         }
 
         .pl-12 {
-          padding-left: 0.75rem; // 12px
+          padding-left: 0.75rem;
         }
 
         @media only screen and (max-width: 500px) {

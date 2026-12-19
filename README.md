@@ -1,5 +1,3 @@
-### G'day/Aloha/Hello there 🤗,
-
 ```bash
 #!/usr/bin/env bash
 COLOR='\033[97m'   # 97 = white, 91 = red, 92 = green, 93 = yellow, 96 = cyan
@@ -17,7 +15,6 @@ EOF
 printf "$RESET"
 ```
 
-<h1 align="center">Hi 👋, I'm Damon Wu</h1>
 <h3 align="center">A passionate software engineer from Sydney</h3>
 <h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>
 

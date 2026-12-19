@@ -4,10 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "next -- -p 4379",
+    "dev": "next dev -p 4379",
     "build": "next build",
-    "start": "next start",
-    "export": "next build && next export"
+    "start": "next start"
   },
   "keywords": [
     "damengrandom",
@@ -23,19 +22,11 @@
   "author": "DamengRandom",
   "license": "ISC",
   "dependencies": {
-    "@zeit/next-sass": "^1.0.1",
-    "next": "^10.0.2",
-    "next-fonts": "^1.0.3",
-    "node-sass": "^5.0.0",
-    "react": "^16.13.1",
-    "react-dom": "^16.13.1"
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
-  "devDependencies": {
-    "elliptic": ">=6.5.4",
-    "next-seo": "^4.17.0",
-    "object-path": ">=0.11.5",
-    "react-helmet": "^6.1.0",
-    "rsuite": "^4.8.5",
-    "serialize-javascript": ">=3.1.0"
+  "engines": {
+    "node": "26.x"
   }
 }

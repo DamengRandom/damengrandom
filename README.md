@@ -1,19 +1,13 @@
-```bash
-#!/usr/bin/env bash
-COLOR='\033[97m'   # 97 = white, 91 = red, 92 = green, 93 = yellow, 96 = cyan
-RESET='\033[0m'
-
-printf "$COLOR"
-cat <<'EOF'
+<div align="center">
+<pre>
 ██████╗  █████╗ ███╗   ███╗███████╗███╗   ██╗ ██████╗ 
 ██╔══██╗██╔══██╗████╗ ████║██╔════╝████╗  ██║██╔════╝ 
 ██║  ██║███████║██╔████╔██║█████╗  ██╔██╗ ██║██║  ███╗
 ██║  ██║██╔══██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║██║   ██║
 ██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║ ╚████║╚██████╔╝
 ╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
-EOF
-printf "$RESET"
-```
+</pre>
+</div>
 
 <h3 align="center">A passionate software engineer from Sydney</h3>
 <h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>

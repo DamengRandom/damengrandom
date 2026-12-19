@@ -1,5 +1,9 @@
 ### G'day/Aloha/Hello there 🤗,
 
+<p align="center">
+  <img src="./dameng.svg" alt="DAMENG" width="580" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Damon Wu</h1>
 <h3 align="center">A passionate software engineer from Sydney</h3>
 <h5 align="center">Welcome to <a href="https://dameng.vercel.app">damengrandom </a> repository, this is damengrandom profilio repository.</h5>

@@ -1,8 +1,21 @@
 ### G'day/Aloha/Hello there 🤗,
 
-<p align="center">
-  <img src="./dameng.svg" alt="DAMENG" width="580" />
-</p>
+```bash
+#!/usr/bin/env bash
+COLOR='\033[97m'   # 97 = white, 91 = red, 92 = green, 93 = yellow, 96 = cyan
+RESET='\033[0m'
+
+printf "$COLOR"
+cat <<'EOF'
+██████╗  █████╗ ███╗   ███╗███████╗███╗   ██╗ ██████╗ 
+██╔══██╗██╔══██╗████╗ ████║██╔════╝████╗  ██║██╔════╝ 
+██║  ██║███████║██╔████╔██║█████╗  ██╔██╗ ██║██║  ███╗
+██║  ██║██╔══██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║██║   ██║
+██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║ ╚████║╚██████╔╝
+╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ 
+EOF
+printf "$RESET"
+```
 
 <h1 align="center">Hi 👋, I'm Damon Wu</h1>
 <h3 align="center">A passionate software engineer from Sydney</h3>

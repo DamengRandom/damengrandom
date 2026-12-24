@@ -15,7 +15,13 @@
   <img src="https://komarev.com/ghpvc/?username=damonwu&label=Profile%20views&color=0e75b6&style=flat" alt="damonwu" />
 </p>
 
-<p align="center"><code>curl -L https://dameng.vercel.app</code></p>
+<div align="center">
+
+```bash
+curl -L https://dameng.vercel.app
+```
+
+</div>
 
 ---
 

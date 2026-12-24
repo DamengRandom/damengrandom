@@ -15,9 +15,10 @@
   <img src="https://komarev.com/ghpvc/?username=damonwu&label=Profile%20views&color=0e75b6&style=flat" alt="damonwu" />
 </p>
 
-<div align="center">
+<div>
 
 ```bash
+# DamengRandom Terminal Bash App
 curl -L https://dameng.vercel.app
 ```
 
